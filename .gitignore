@@ -1,0 +1,9 @@
+Bot.json
+venv/
+__pycache__/
+*.pyc
+instance/
+temp.docx
+notes_audio.wav
+realtime_audio.wav
+song_query.wav
